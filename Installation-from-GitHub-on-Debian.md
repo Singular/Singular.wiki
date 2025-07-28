@@ -67,6 +67,7 @@ This version of the instructions was tested on Ubuntu 13.04 for Singular 4.
    * `cd flint2`
 
    Compile Flint and install into the folder tmp in your home directory
+   * `./bootstrap.sh`
    * `./configure --with-gmp=/usr --prefix=$HOME/tmp --with-mpfr=/usr`
    * `make -j 2`
    * `make install`
